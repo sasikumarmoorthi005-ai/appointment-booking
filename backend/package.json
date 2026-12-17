@@ -1,0 +1,20 @@
+{
+  "name": "appointment-booking-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^6.0.0",
+    "@as-integrations/express4": "^2.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "graphql": "^17.1.0",
+    "mysql2": "^3.26.6",
+    "sequelize": "^6.37.8"
+  }
+}
